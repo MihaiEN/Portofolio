@@ -2728,3 +2728,22 @@ h3 {
     border-color: #b7c7d9;
   }
 }
+
+
+/* Featured school assessment case study — navy, muted blue, beige and brown. */
+.assessment-feature{scroll-margin-top:96px;border-color:#7396b7;background:linear-gradient(145deg,#1b3150,#14243a)}
+.assessment-feature .case-status{color:#dce8f6}
+.assessment-feature .assessment-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#38516f;border:1px solid #38516f;border-radius:12px;overflow:hidden;margin:1.4rem 0 .65rem}
+.assessment-metrics>div{display:flex;flex-direction:column;gap:.35rem;padding:1rem;background:#182d49;min-width:0}
+.assessment-metrics strong{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.9rem,4vw,2.75rem);font-weight:400;color:#fffdf8;line-height:1.1}
+.assessment-metrics span{font-size:.78rem;color:#dce8f6;line-height:1.4}
+.assessment-feature .assessment-audit-note{font-size:.78rem;color:#dce8f6;margin-bottom:1.5rem}
+.assessment-feature .assessment-pathways{grid-template-columns:1fr}
+.assessment-cta{display:grid;gap:1rem;align-items:center;margin:1.4rem 0;padding:1.25rem;border:1px solid #7396b7;background:#e9dfd0;border-radius:14px}
+.assessment-cta h4{font-size:1.15rem;margin:0 0 .35rem;color:#14243a!important}
+.assessment-cta p{color:#655747!important;font-size:.9rem;margin:0}
+.assessment-button{display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:46px;padding:.8rem 1rem;border-radius:8px;background:#1b3150;color:#fffdf8!important;font-size:.88rem;font-weight:700;text-align:center;transition:background 200ms ease}
+.assessment-button:hover,.assessment-button:focus-visible{background:#315f94}
+@media(min-width:700px){.assessment-feature .assessment-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.assessment-feature .assessment-pathways{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:980px){.assessment-cta{grid-template-columns:minmax(0,1fr) auto}}
+@media print{.assessment-feature{background:#fffdf8!important;color:#14243a!important;box-shadow:none}.assessment-metrics>div{background:#eee6d9!important}.assessment-metrics strong,.assessment-metrics span,.assessment-feature .assessment-audit-note{color:#14243a!important}.assessment-button{display:none}}
