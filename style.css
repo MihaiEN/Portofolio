@@ -2770,3 +2770,14 @@ h1 em{font-family:inherit;font-weight:inherit;font-style:normal;color:#285b87}
 @media(min-width:700px){.assessment-summary-points{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{.assessment-summary-points h4,.assessment-summary-points p{color:#173451!important}.assessment-summary-points{border-color:#d9cdbb}}
+
+
+/* Recruiter-first evidence: concise summaries, optional detail. */
+.case-expand{margin:1rem 0 1.3rem;border:1px solid var(--line-dark);border-radius:var(--portfolio-radius);background:#173451}
+.case-expand>summary{cursor:pointer;padding:1rem 1.15rem;color:#fffcf6;font-size:.9rem;font-weight:650;list-style-position:inside;line-height:1.45}
+.case-expand>summary:hover,.case-expand>summary:focus-visible{background:#285b87}
+.case-expand[open]>summary{border-bottom:1px solid var(--line-dark)}
+.case-expand-content{padding:0 1.1rem 1.1rem;min-width:0}
+.case-expand-content>*:first-child{margin-top:1rem}
+@media(max-width:520px){.case-expand-content{padding:0 .65rem .65rem}.case-expand>summary{padding:.85rem}.assessment-summary-points h4{font-size:1rem}}
+@media print{.case-expand{background:#fffcf6!important;border-color:#d9cdbb}.case-expand>summary{color:#173451!important}}
