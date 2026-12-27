@@ -2747,3 +2747,26 @@ h3 {
 @media(min-width:700px){.assessment-feature .assessment-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.assessment-feature .assessment-pathways{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:980px){.assessment-cta{grid-template-columns:minmax(0,1fr) auto}}
 @media print{.assessment-feature{background:#fffdf8!important;color:#14243a!important;box-shadow:none}.assessment-metrics>div{background:#eee6d9!important}.assessment-metrics strong,.assessment-metrics span,.assessment-feature .assessment-audit-note{color:#14243a!important}.assessment-button{display:none}}
+
+
+/* Shared portfolio identity: restrained typography, flat surfaces and consistent spacing. */
+:root{--ink:var(--portfolio-ink);--ink-2:#183853;--paper:var(--portfolio-bg);--paper-2:var(--portfolio-bg);--white:var(--portfolio-paper);--muted:var(--portfolio-muted);--line:var(--portfolio-line);--accent:var(--portfolio-blue);--accent-soft:var(--portfolio-soft);--radius:var(--portfolio-radius);--shell:1120px;--shadow:none}
+body{font-family:var(--portfolio-font)}
+h1,h2,h3{font-family:var(--portfolio-font);font-weight:650;letter-spacing:-.04em}
+h1{font-size:clamp(2.9rem,6.1vw,5rem)}h2{font-size:clamp(1.8rem,3.3vw,2.65rem)}
+h1 em{font-family:inherit;font-weight:inherit;font-style:normal;color:#285b87}
+.hero{background:var(--portfolio-bg)}.hero-grid{opacity:.16}.hero-dossier,.evidence-case,.success-story,.additional-evidence,.credential-card,.contact-panel,.case-panel{box-shadow:none;border-radius:var(--portfolio-radius)}
+.evidence-case,.assessment-feature{background:#183853}.case-panel{background:#173451}
+.assessment-feature .assessment-metrics,.assessment-cta,.assessment-button,.button,.case-workstream-grid article{border-radius:var(--portfolio-radius)}
+.assessment-metrics>div{background:#173451}.assessment-metrics strong{font-family:var(--portfolio-font);font-weight:600}
+.assessment-cta{background:var(--portfolio-bg);border-color:var(--portfolio-line)}
+.assessment-button{background:var(--portfolio-ink)}
+.assessment-summary-points{display:grid;gap:1rem;margin:1.4rem 0;padding:1rem 0;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.assessment-summary-points h4{font-size:1rem;margin:0 0 .5rem;color:var(--white)}
+.assessment-summary-points p{font-size:.88rem;line-height:1.6;color:#dce8f3;margin:0}
+.assessment-feature .assessment-pathways article{padding:1rem}
+.assessment-feature .assessment-audit-note{max-width:80ch}
+.micro-label,.case-panel-label,.evidence-type{letter-spacing:.09em}
+@media(min-width:700px){.assessment-summary-points{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{.assessment-summary-points h4,.assessment-summary-points p{color:#173451!important}.assessment-summary-points{border-color:#d9cdbb}}
